@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "tag": "v0.7.0-build.37",
-  "notes": "Nieuw: de bibliotheek met alle fonts op je Mac (knop naast Sync nu).",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/11ce3f69157db7d38ef396b800ed550dd6856eab/Typesetter.zip"
+  "version": "0.8.0",
+  "tag": "v0.8.0-build.41",
+  "notes": "Nieuw in de bibliotheek: fonts vergelijken, alle tekens van een font bekijken, en een nieuw ontwerp in de stijl van KC Plugin Manager.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/9a4b8c9dabb650c10ee89927f8ed06f658e24567/Typesetter.zip"
 }
