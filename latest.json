@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
-  "tag": "v0.9.0-build.44",
-  "notes": "Nieuw in de bibliotheek: Problemen. Typesetter zoekt dubbele, kapotte en verouderde fonts en ruimt dubbele bestanden veilig op.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/197c0b1063f2d1753fe8030e2aca672bc84bffea/Typesetter.zip"
+  "version": "0.10.0",
+  "tag": "v0.10.0-build.47",
+  "notes": "Nieuw: fonts aan- en uitzetten op deze Mac, per font, familie, klant of collectie. Uitgezette fonts blijven in je bibliotheek en op je andere Mac.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/169482cc5dc122215a4013a59bfafe87244895f7/Typesetter.zip"
 }
