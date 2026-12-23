@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "tag": "v0.8.0-build.41",
-  "notes": "Nieuw in de bibliotheek: fonts vergelijken, alle tekens van een font bekijken, en een nieuw ontwerp in de stijl van KC Plugin Manager.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/9a4b8c9dabb650c10ee89927f8ed06f658e24567/Typesetter.zip"
+  "version": "0.9.0",
+  "tag": "v0.9.0-build.44",
+  "notes": "Nieuw in de bibliotheek: Problemen. Typesetter zoekt dubbele, kapotte en verouderde fonts en ruimt dubbele bestanden veilig op.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/197c0b1063f2d1753fe8030e2aca672bc84bffea/Typesetter.zip"
 }
