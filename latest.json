@@ -1,6 +1,6 @@
 {
-  "version": "0.11.0",
-  "tag": "v0.11.0-build.51",
-  "notes": "Licht en donker, een terugknop bij Alle tekens en Vergelijken, een vergelijkbalk onder de lijst, en het venster groeit niet meer vanzelf.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/28b8d2e10ac3325cd8996d25b1a4990153b2b1aa/Typesetter.zip"
+  "version": "0.12.0",
+  "tag": "v0.12.0-build.55",
+  "notes": "Het venster is nu de app: teams, instellingen en prullenbak in de zijbalk, sync-status bovenin, rechtsklik op een familie. De menubalk is klein: zoeken, fonts toevoegen, delen en snel exporteren.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/93719d1b191b7d6e21d3749c3b59a9aa7ab023b3/Typesetter.zip"
 }
