@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "tag": "v0.10.0-build.47",
-  "notes": "Nieuw: fonts aan- en uitzetten op deze Mac, per font, familie, klant of collectie. Uitgezette fonts blijven in je bibliotheek en op je andere Mac.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/169482cc5dc122215a4013a59bfafe87244895f7/Typesetter.zip"
+  "version": "0.11.0",
+  "tag": "v0.11.0-build.51",
+  "notes": "Licht en donker, een terugknop bij Alle tekens en Vergelijken, een vergelijkbalk onder de lijst, en het venster groeit niet meer vanzelf.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/28b8d2e10ac3325cd8996d25b1a4990153b2b1aa/Typesetter.zip"
 }
