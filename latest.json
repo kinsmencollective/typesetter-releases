@@ -1,6 +1,6 @@
 {
-  "version": "0.12.0",
-  "tag": "v0.12.0-build.55",
-  "notes": "Het venster is nu de app: teams, instellingen en prullenbak in de zijbalk, sync-status bovenin, rechtsklik op een familie. De menubalk is klein: zoeken, fonts toevoegen, delen en snel exporteren.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/93719d1b191b7d6e21d3749c3b59a9aa7ab023b3/Typesetter.zip"
+  "version": "0.13.0",
+  "tag": "v0.13.0-build.58",
+  "notes": "Nieuw hoofdscherm volgens het Kinsmen-designsysteem, inklapbare groepen in de zijbalk, rechtsklik en ••• in Kinsmen-stijl, en het venster komt vooraan als je Typesetter opent.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/baa7d10fb0bb6f60618faed63e715bca984f12df/Typesetter.zip"
 }
