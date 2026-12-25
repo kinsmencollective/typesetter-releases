@@ -1,6 +1,6 @@
 {
-  "version": "0.13.0",
-  "tag": "v0.13.0-build.58",
-  "notes": "Nieuw hoofdscherm volgens het Kinsmen-designsysteem, inklapbare groepen in de zijbalk, rechtsklik en ••• in Kinsmen-stijl, en het venster komt vooraan als je Typesetter opent.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/baa7d10fb0bb6f60618faed63e715bca984f12df/Typesetter.zip"
+  "version": "0.14.0",
+  "tag": "v0.14.0-build.63",
+  "notes": "Rustiger fontpaneel met duidelijke acties, instellingen in twee kolommen, en bij elke familie aparte knoppen voor delen met team en exporteren.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/b9cba4e60e2a30b37650f9082f15d5adb00dd54d/Typesetter.zip"
 }
