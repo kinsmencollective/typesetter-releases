@@ -1,0 +1,36 @@
+# Elke maandag (en op verzoek): de lijst van alle Google Fonts bijwerken voor de Google Fonts-pagina in Typesetter.
+# Nodig: een sleutel voor de Google Fonts-API als geheim GOOGLE_FONTS_API_KEY in deze repository.
+name: Google Fonts
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lijst maken
+        env:
+          GOOGLE_FONTS_API_KEY: ${{ secrets.GOOGLE_FONTS_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$GOOGLE_FONTS_API_KEY" ]; then
+            echo "::warning::Geen sleutel: zet GOOGLE_FONTS_API_KEY bij Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          python3 scripts/google-fonts.py google-fonts.json
+
+      - name: Opslaan
+        run: |
+          git add google-fonts.json
+          if git diff --cached --quiet; then echo "niets veranderd"; exit 0; fi
+          git -c user.name="Typesetter" -c user.email="typesetter@users.noreply.github.com" commit -qm "Google Fonts-lijst bijgewerkt"
+          git pull -q --rebase origin main
+          git push -q origin main

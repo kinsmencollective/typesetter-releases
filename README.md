@@ -23,3 +23,9 @@ Typesetter zoekt zelf naar nieuwe versies (Instellingen → Updates). Is er een 
 - `latest.json`: versienummer en download-adres, waar de app naar kijkt.
 
 De broncode staat niet in deze repository.
+
+## Google Fonts-lijst
+
+`google-fonts.json` is de lijst van alle Google Fonts voor de Google Fonts-pagina in Typesetter. GitHub maakt hem
+elke maandag opnieuw (`.github/workflows/google-fonts.yml`, `scripts/google-fonts.py`) uit de officiële Google
+Fonts-API. Daarvoor staat een sleutel als geheim `GOOGLE_FONTS_API_KEY` in deze repository.
