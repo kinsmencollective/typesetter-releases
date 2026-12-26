@@ -1,6 +1,6 @@
 {
-  "version": "0.14.0",
-  "tag": "v0.14.0-build.63",
-  "notes": "Rustiger fontpaneel met duidelijke acties, instellingen in twee kolommen, en bij elke familie aparte knoppen voor delen met team en exporteren.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/b9cba4e60e2a30b37650f9082f15d5adb00dd54d/Typesetter.zip"
+  "version": "0.15.0",
+  "tag": "v0.15.0-build.66",
+  "notes": "Geen lichte rand meer om het venster, knoppen in de lijst netjes onder elkaar met de labels eronder, en een kleiner venster werkt beter: smalle zijbalk en het fontpaneel schuift over de lijst.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/ed2e62cb0c3a53ce3eb47a8659476d3b28573a1f/Typesetter.zip"
 }
