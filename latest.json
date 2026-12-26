@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "tag": "v0.16.0-build.68",
-  "notes": "Nieuw: Google Fonts. Zoek in alle Google Fonts, met een voorbeeld in het font zelf, en voeg een familie met één klik toe aan je bibliotheek.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/a379462aae9404eeb5203fefab3e958971abde3c/Typesetter.zip"
+  "version": "0.16.1",
+  "tag": "v0.16.1-build.71",
+  "notes": "Google Fonts is veel sneller: alleen wat in beeld is wordt geladen, en wat nu in beeld komt gaat voor.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/a3401fd879487aa36a0eb9b510bc33d0b262fabd/Typesetter.zip"
 }
