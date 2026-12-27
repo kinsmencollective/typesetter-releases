@@ -1,6 +1,6 @@
 {
-  "version": "0.17.0",
-  "tag": "v0.17.0-build.75",
-  "notes": "Google Fonts: klik op een font voor alle stijlen, een groot voorbeeld, licentie en toevoegen. Open Typesetter sluit nu het menu in de menubalk.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/02c51ba245bfeee0730d2613e7ee96438c6042ff/Typesetter.zip"
+  "version": "0.17.1",
+  "tag": "v0.17.1-build.76",
+  "notes": "Labels in de lijst staan netter: de bron (My fonts, System) staat altijd helemaal rechts, Variabel en klant schuiven er links naast.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/fed29507d80d76694dbe67bbf881564cd9ac9c41/Typesetter.zip"
 }
