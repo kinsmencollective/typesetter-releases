@@ -1,6 +1,6 @@
 {
-  "version": "0.19.1",
-  "tag": "v0.19.1-build.83",
-  "notes": "Nieuw uiterlijk: de werkbank. Links een rustige zijbalk met al je fonts, teams, klanten en collecties. In het midden een kalme lijst; per font kun je nog steeds delen met je team, exporteren, vergelijken en aan- of uitzetten. Rechts staat het gekozen font groot, met Delen met team, Exporteren en alle stijlen in hun eigen letter. Zonder keuze zie je daar wat er onlangs gebeurde.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/d7174ff5f49264ed95b95020456f9eb2ebad03c7/Typesetter.zip"
+  "version": "0.19.2",
+  "tag": "v0.19.2-build.84",
+  "notes": "Zoeken staat nu klein bovenin, naast Fonts toevoegen; de voorbeeldtekst krijgt de ruimte. Soorten zijn weer losse knoppen en de grootte weer een schuifje. Systeemfonts hebben ook het aan/uit-knopje (grijs, want macOS regelt die). Het paneel rechts is iets breder en verspringt niet meer als je een ander font kiest. Bij variabele fonts staan Delen met team, Exporteren en Op deze Mac er nu ook.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/b69d6e888534320502314384318cb6acc25e8b52/Typesetter.zip"
 }
