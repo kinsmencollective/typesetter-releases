@@ -1,6 +1,6 @@
 {
-  "version": "0.17.2",
-  "tag": "v0.17.2-build.77",
-  "notes": "Google Fonts: Toevoegen heeft de accentkleur, en na het toevoegen verschijnt een kleine melding onderin die vanzelf verdwijnt.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/97219969457c687ab94ef189eed6a9c14d4528da/Typesetter.zip"
+  "version": "0.18.0",
+  "tag": "v0.18.0-build.80",
+  "notes": "Typesetter heeft een eigen look: rustig licht, met witte kaarten, pillen en lime. Navigatie bovenin in plaats van de zwarte zijbalk. Bovenaan de bibliotheek een overzicht van deze Mac en je soorten fonts (klik op een vlak om te filteren). Rechts een Activiteit-kolom: wat je toevoegde, wat er gesynct is, wat je deelde of uitzette. Fonts staan als losse kaarten in de lijst.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/f31b51398961980f515d818065a98082f570188e/Typesetter.zip"
 }
