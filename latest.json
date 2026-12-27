@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
-  "tag": "v0.18.0-build.80",
-  "notes": "Typesetter heeft een eigen look: rustig licht, met witte kaarten, pillen en lime. Navigatie bovenin in plaats van de zwarte zijbalk. Bovenaan de bibliotheek een overzicht van deze Mac en je soorten fonts (klik op een vlak om te filteren). Rechts een Activiteit-kolom: wat je toevoegde, wat er gesynct is, wat je deelde of uitzette. Fonts staan als losse kaarten in de lijst.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/f31b51398961980f515d818065a98082f570188e/Typesetter.zip"
+  "version": "0.18.1",
+  "tag": "v0.18.1-build.81",
+  "notes": "Het scherm past nu altijd in het venster: niets valt meer links of rechts buiten beeld. De melding 'Gegevens van een andere Mac zijn nog niet binnen' verschijnt niet meer; Typesetter wacht gewoon tot iCloud ze heeft opgehaald. De vlakken in het overzicht tellen samen op tot 100 %.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/45ddcec0a800f741e9d0be8edd56d2220e7f7725/Typesetter.zip"
 }
