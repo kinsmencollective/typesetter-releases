@@ -1,6 +1,6 @@
 {
-  "version": "0.16.1",
-  "tag": "v0.16.1-build.71",
-  "notes": "Google Fonts is veel sneller: alleen wat in beeld is wordt geladen, en wat nu in beeld komt gaat voor.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/a3401fd879487aa36a0eb9b510bc33d0b262fabd/Typesetter.zip"
+  "version": "0.17.0",
+  "tag": "v0.17.0-build.75",
+  "notes": "Google Fonts: klik op een font voor alle stijlen, een groot voorbeeld, licentie en toevoegen. Open Typesetter sluit nu het menu in de menubalk.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/02c51ba245bfeee0730d2613e7ee96438c6042ff/Typesetter.zip"
 }
