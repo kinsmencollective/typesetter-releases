@@ -1,6 +1,6 @@
 {
-  "version": "0.17.1",
-  "tag": "v0.17.1-build.76",
-  "notes": "Labels in de lijst staan netter: de bron (My fonts, System) staat altijd helemaal rechts, Variabel en klant schuiven er links naast.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/fed29507d80d76694dbe67bbf881564cd9ac9c41/Typesetter.zip"
+  "version": "0.17.2",
+  "tag": "v0.17.2-build.77",
+  "notes": "Google Fonts: Toevoegen heeft de accentkleur, en na het toevoegen verschijnt een kleine melding onderin die vanzelf verdwijnt.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/97219969457c687ab94ef189eed6a9c14d4528da/Typesetter.zip"
 }
