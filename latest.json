@@ -1,6 +1,6 @@
 {
-  "version": "0.19.2",
-  "tag": "v0.19.2-build.84",
-  "notes": "Zoeken staat nu klein bovenin, naast Fonts toevoegen; de voorbeeldtekst krijgt de ruimte. Soorten zijn weer losse knoppen en de grootte weer een schuifje. Systeemfonts hebben ook het aan/uit-knopje (grijs, want macOS regelt die). Het paneel rechts is iets breder en verspringt niet meer als je een ander font kiest. Bij variabele fonts staan Delen met team, Exporteren en Op deze Mac er nu ook.",
-  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/b69d6e888534320502314384318cb6acc25e8b52/Typesetter.zip"
+  "version": "0.19.4",
+  "tag": "v0.19.4-build.86",
+  "notes": "Collecties zijn weg uit de app; Typesetter laat je Font Book-collecties voortaan met rust. De Google Fonts-pagina heeft nu dezelfde indeling als je eigen fonts: zoeken bovenin, je voorbeeldtekst, soorten en grootte, een rustige lijst en rechts het gekozen font groot met Toevoegen en alle stijlen.",
+  "url": "https://raw.githubusercontent.com/kinsmencollective/typesetter-releases/19c0120fee7f7a4b457256568331f68a8581867b/Typesetter.zip"
 }
